@@ -1,0 +1,146 @@
+ThemeName=                                 "x-macos theme"
+ThemeAuthor=                               "mirae"
+ThemeDescription=                          "macOS-inspired, lightweight, flat,theme"
+
+Look=                                      flat
+Gradients=                                 ""
+
+RolloverButtonsSupported=                  1
+TitleButtonsSupported=                     "xmis"
+TitleButtonsLeft=                          "xim"
+TitleButtonsRight=                         "s"
+
+TaskBarClockLeds=                          0
+TrayDrawBevel=                             0
+
+# ─────────────────────────
+# Geometry (TITLEBAR UNTOUCHED)
+# ─────────────────────────
+BorderSizeX=                               5
+BorderSizeY=                               5
+DlgBorderSizeX=                            5
+DlgBorderSizeY=                            5
+
+CornerSizeX=                               20
+CornerSizeY=                               20
+
+TitleBarHeight=                            20
+TitleBarJustify=                           50
+
+ScrollBarX=                                14
+ScrollBarY=                                14
+
+# ─────────────────────────
+# Icon sizes
+# ─────────────────────────
+MenuIconSize=                              24
+SmallIconSize=                             24
+LargeIconSize=                             32
+HugeIconSize=                              48
+
+# ─────────────────────────
+# Fonts (title untouchd)
+# ─────────────────────────
+TitleFontNameXft=                          "Inter:style=Regular:size=11"
+StatusFontNameXft=                         "Inter:size=11"
+MenuFontNameXft=                           "Inter:size=12"
+NormalTaskBarFontNameXft=                  "Inter:size=11"
+ActiveTaskBarFontNameXft=                  "Inter:style=Medium:size=11"
+ListBoxFontNameXft=                        "Inter:size=11"
+ToolTipFontNameXft=                        "Inter:size=11"
+QuickSwitchFontNameXft=                    "Inter:size=12"
+ClockFontNameXft=                          "Inter:size=12"
+
+# ─────────────────────────
+# Dialogs
+# ─────────────────────────
+ColorDialog=                               "rgb:2C/2C/2E"
+ColorDialogSelectionText=                  "rgb:FF/FF/FF"
+
+# ─────────────────────────
+# TASKBAR / TASK MANAGER (MAIN CHANGE)
+# macOS-style, 
+# ─────────────────────────
+TaskBarHeight=                             28
+
+ColorDefaultTaskBar=                       "rgb:2C/2C/2E"
+ColorToolButton=                           "rgb:2C/2C/2E"
+
+# Task buttons (inactive)
+ColorNormalButton=                         "rgb:2C/2C/2E"
+ColorNormalButtonText=                     "rgb:E6/E6/E6"
+
+# Task buttons (active)
+ColorActiveButton=                         "rgb:3A/3A/3C"
+ColorActiveButtonText=                     "rgb:FF/FF/FF"
+
+# Taskbar apps
+ColorNormalTaskBarApp=                     "rgb:2C/2C/2E"
+ColorNormalTaskBarAppText=                 "rgb:E6/E6/E6"
+
+ColorActiveTaskBarApp=                     "rgb:3A/3A/3C"
+ColorActiveTaskBarAppText=                 "rgb:FF/FF/FF"
+
+ColorMinimizedTaskBarApp=                  "rgb:2C/2C/2E"
+ColorMinimizedTaskBarAppText=              "rgb:9A/9A/9A"
+
+ColorInvisibleTaskBarApp=                  "rgb:2C/2C/2E"
+ColorInvisibleTaskBarAppText=              "rgb:2C/2C/2E"
+
+# ─────────────────────────
+# Menu
+# ─────────────────────────
+ColorNormalMenu=                           "rgb:32/32/34"
+ColorActiveMenu=                           "rgb:32/32/34"
+
+ColorNormalMenuItemText=                   "rgb:E6/E6/E6"
+ColorActiveMenuItem=                       "rgb:48/48/4A"
+ColorActiveMenuItemText=                   "rgb:FF/FF/FF"
+
+ColorDisabledMenuItemText=                 "rgb:8A/8A/8A"
+ColorDisabledMenuItemShadow=               "rgb:00/00/00"
+
+# ─────────────────────────
+# Titlebar colors (unchanged behavior)
+# ─────────────────────────
+ColorNormalBorder=                         "rgb:3A/3A/3C"
+ColorActiveBorder=                         "rgb:3A/3A/3C"
+
+ColorNormalTitleBarText=                   "rgb:9A/9A/9A"
+ColorActiveTitleBarText=                   "rgb:FF/FF/FF"
+
+# ─────────────────────────
+# Tooltip
+# ─────────────────────────
+ColorToolTip=                              "rgb:32/32/34"
+ColorToolTipText=                          "rgb:FF/FF/FF"
+
+# ─────────────────────────
+# QuickSwitch
+# ─────────────────────────
+ColorQuickSwitch=                          "rgb:32/32/34"
+ColorQuickSwitchText=                      "rgb:E6/E6/E6"
+
+# ─────────────────────────
+# ListBox
+# ─────────────────────────
+ColorListBox=                              "rgb:32/32/34"
+ColorListBoxText=                          "rgb:E6/E6/E6"
+ColorListBoxSelection=                     "rgb:0A/84/FF"
+ColorListBoxSelectionText=                 "rgb:FF/FF/FF"
+
+# ─────────────────────────
+# Clock
+# ─────────────────────────
+ColorClock=                                "rgb:2C/2C/2E"
+ColorClockText=                            "rgb:E6/E6/E6"
+
+# ─────────────────────────
+# ScrollBar
+# ─────────────────────────
+ColorScrollBar=                            "rgb:32/32/34"
+ColorScrollBarButton=                      "rgb:32/32/34"
+ColorScrollBarSlider=                      "rgb:48/48/4A"
+ColorScrollBarArrow=                       "rgb:32/32/34"
+ColorScrollBarButtonArrow=                 "rgb:E6/E6/E6"
+ColorScrollBarInactiveArrow=               "rgb:9A/9A/9A"
